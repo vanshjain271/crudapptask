@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Task Manager</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="app">
+
+    <h1>Task Manager</h1>
+
+    <div class="input-row">
+      <input id="taskInput" placeholder="Enter a new task..." />
+      <button onclick="addTask()">Add</button>
+    </div>
+
+    <div class="stats">
+      <span id="total">Total: 0</span>
+      <span id="done">Completed: 0</span>
+    </div>
+
+    <ul id="taskList"></ul>
+
+    <p id="emptyMsg" class="empty">No tasks yet. Add one 🚀</p>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
